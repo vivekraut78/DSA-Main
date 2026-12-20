@@ -9,3 +9,8 @@ void printName(int n)
     cout<<"Vivek"<<endl;
     printName(n-1);
 }
+
+int main()
+{
+    printName(5);
+}
