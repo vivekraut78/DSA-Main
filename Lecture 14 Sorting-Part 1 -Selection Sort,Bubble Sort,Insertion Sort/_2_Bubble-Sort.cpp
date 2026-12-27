@@ -1,6 +1,10 @@
 #include <bits/stdc++.h>
 using namespace std;
 
+
+//worst and avg complexity:
+// O(N^2)
+//Best: O(N)
 void bubbleSort(int arr[],int n)
 {
     for(int i=0;i<n;i++)
